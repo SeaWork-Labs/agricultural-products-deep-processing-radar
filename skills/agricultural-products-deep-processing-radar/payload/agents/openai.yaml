@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "农产品深加工项目招投标商机雷达"
+display_name_en: "Agricultural Products Deep Processing Radar"
+short_description: "查农产品加工与精深加工项目工程商机"
+description: "面向建筑施工、机电安装、食品与轻工设计及EPC总承包企业发现农产品深加工项目采购线索；覆盖粮油、果蔬、畜禽、水产、乳品、茶叶、中药材等农产品加工与精深加工项目的新建改扩建、加工车间与洁净厂房、生产线安装调试、制冷供热、污水处理与检验检测研发用房及监理咨询；默认查全国近30个自然日第1页，排除初级农产品种养与实物采购、交易市场与产业园基础设施、食品生产线设备单采及运营招商，分析默认近6个月有限样本。"
+default_prompt: "使用 $agricultural-products-deep-processing-radar 查询农产品深加工项目商机，并保留加工品类与产能、加工车间与生产线、标段与业务形态、金额口径、资质业绩要求及工期与投产衔接的核验状态。"
+examples_zh:
+  - "查全国近30天农产品深加工和精深加工项目，先看第1页。"
+  - "查山东、河南、四川粮油果蔬与畜禽水产加工项目的工程施工及EPC总承包，含监理。"
+  - "分析近6个月农产品加工项目，说明加工品类、生产线与洁净车间、投资额与预算口径。"
+examples_en:
+  - "Find nationwide agricultural products deep-processing projects from the past 30 days, starting with page one."
+  - "Find grain, oil, fruit, vegetable, livestock and aquatic processing plant works and EPC contracts in Shandong, Henan and Sichuan, including supervision."
+  - "Analyze six months of agricultural products processing projects, stating processing categories, production lines, clean rooms and budget bases."
+interface:
+  display_name: "农产品深加工项目招投标商机雷达"
+  short_description: "查农产品加工与精深加工项目工程商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $agricultural-products-deep-processing-radar 查询农产品深加工项目商机。"
